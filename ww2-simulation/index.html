@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mô Phỏng Trận Chiến WW2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="simulation-container">
+        <!-- Nền chiến trường -->
+        <div id="battleground" style="background-image: url('assets/battleground.png');"></div>
+        
+        <!-- Canvas dùng để vẽ đạn, lửa và khói (không dùng ảnh để tránh lỗi CORS) -->
+        <canvas id="effectsCanvas"></canvas>
+        
+        <!-- Vùng chứa xe tăng và lính (dùng DOM elements để dùng được mix-blend-mode) -->
+        <div id="entities-container"></div>
+        
+        <!-- Bảng thông tin -->
+        <div id="ui-panel">
+            <h2>TRẬN CHIẾN MÔ PHỎNG</h2>
+            <div class="stats">
+                <div class="team ally">
+                    <h3>ĐỒNG MINH</h3>
+                    <p>Xe tăng: <span id="ally-tanks">0</span></p>
+                    <p>Bộ binh: <span id="ally-soldiers">0</span></p>
+                </div>
+                <div class="team axis">
+                    <h3>PHE TRỤC</h3>
+                    <p>Xe tăng: <span id="axis-tanks">0</span></p>
+                    <p>Bộ binh: <span id="axis-soldiers">0</span></p>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="spawn-ally">Thêm Đồng Minh</button>
+                <button id="spawn-axis">Thêm Phe Trục</button>
+                <button id="start-battle" class="primary">BẮT ĐẦU</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

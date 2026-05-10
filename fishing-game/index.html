@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Fishing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="ui-container" class="hidden">
+        <div class="glass-panel score-panel">
+            <h2>Điểm: <span id="score">0</span></h2>
+        </div>
+        <div class="glass-panel instructions">
+            <p>Nhấn chuột vào mặt nước để thả <b>Ống Máu</b></p>
+        </div>
+    </div>
+    
+    <div id="main-menu" class="glass-panel">
+        <h1>Neon Fishing</h1>
+        <p>Bắt cá bằng cách thả ống máu!</p>
+        <button id="start-btn">Bắt Đầu Chơi</button>
+    </div>
+
+    <div id="game-over" class="glass-panel hidden">
+        <h1>Hết Giờ!</h1>
+        <p>Điểm của bạn: <span id="final-score">0</span></p>
+        <button id="restart-btn">Chơi Lại</button>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

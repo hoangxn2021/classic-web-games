@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Ultra - Modern Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="background-decor"></div>
+        
+        <header class="main-header">
+            <h1 class="logo-glow">RẮN<span>SIÊU CẤP</span></h1>
+            <div class="header-divider"></div>
+        </header>
+
+        <div class="game-wrapper">
+            <aside class="game-sidebar left">
+                <div class="stat-card glass">
+                    <span class="stat-label">ĐIỂM SỐ</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-card glass">
+                    <span class="stat-label">KỶ LỤC</span>
+                    <span id="highScore" class="stat-value">0</span>
+                </div>
+            </aside>
+
+            <main class="canvas-container glass-premium">
+                <canvas id="gameCanvas"></canvas>
+                
+                <div id="overlay" class="game-overlay">
+                    <div class="overlay-content">
+                        <div class="logo-stack">
+                            <h2 id="overlay-title">SẴN SÀNG?</h2>
+                            <p class="overlay-subtitle">Nhấn BẮT ĐẦU để vào trận</p>
+                        </div>
+                        <button id="start-btn" class="glow-button">
+                            <span class="btn-text">BẮT ĐẦU CHƠI</span>
+                            <div class="btn-glow"></div>
+                        </button>
+                        <div class="controls-guide">
+                            <div class="control-key">W</div>
+                            <div class="control-key">A</div>
+                            <div class="control-key">S</div>
+                            <div class="control-key">D</div>
+                            <span class="control-text">ĐỂ DI CHUYỂN</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="game-sidebar right">
+                <div class="stat-card glass">
+                    <span class="stat-label">TỐC ĐỘ</span>
+                    <span id="speed-val" class="stat-value">1.0x</span>
+                </div>
+                <div class="stat-card glass help-card">
+                    <span class="stat-label">MẸO</span>
+                    <p class="tip-text">Ăn các hạt năng lượng để lớn nhanh và tăng tốc độ.</p>
+                </div>
+            </aside>
+        </div>
+
+        <div class="mobile-hud">
+            <div class="d-pad">
+                <button id="up" class="nav-btn">↑</button>
+                <div class="mid-row">
+                    <button id="left" class="nav-btn">←</button>
+                    <button id="right" class="nav-btn">→</button>
+                </div>
+                <button id="down" class="nav-btn">↓</button>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <p>THIẾT KẾ CHO HIỆU SUẤT CAO • 2026</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

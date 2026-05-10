@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Modern Classic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1 class="glow-text">XẾP GẠCH</h1>
+            <p class="subtitle">PHONG CÁCH HIỆN ĐẠI</p>
+        </header>
+
+        <main class="game-area">
+            <div class="sidebar left">
+                <div class="stat-panel glass">
+                    <h3>ĐIỂM SỐ</h3>
+                    <div id="score" class="stat-value">000000</div>
+                </div>
+                <div class="stat-panel glass">
+                    <h3>CẤP ĐỘ</h3>
+                    <div id="level" class="stat-value">1</div>
+                </div>
+                <div class="stat-panel glass">
+                    <h3>SỐ HÀNG</h3>
+                    <div id="lines" class="stat-value">0</div>
+                </div>
+            </div>
+
+            <div class="canvas-container glass">
+                <canvas id="tetris" width="240" height="400"></canvas>
+                <div id="overlay" class="overlay">
+                    <div class="overlay-content">
+                        <h2 id="overlay-title">SẴN SÀNG?</h2>
+                        <button id="start-btn" class="btn-primary">BẮT ĐẦU CHƠI</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar right">
+                <div class="stat-panel glass next-panel">
+                    <h3>TIẾP THEO</h3>
+                    <div class="next-preview-container">
+                        <canvas id="next" width="80" height="80"></canvas>
+                    </div>
+                </div>
+                <div class="controls-guide glass">
+                    <h3>ĐIỀU KHIỂN</h3>
+                    <ul>
+                        <li><span>← →</span> Di chuyển</li>
+                        <li><span>↑</span> Xoay gạch</li>
+                        <li><span>↓</span> Rơi nhanh</li>
+                        <li><span>Dấu cách</span> Thả ngay</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <div class="mobile-controls">
+            <button id="left" class="control-btn">←</button>
+            <button id="rotate" class="control-btn">↻</button>
+            <button id="right" class="control-btn">→</button>
+            <button id="down" class="control-btn">↓</button>
+            <button id="drop" class="control-btn">⤓</button>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Được phát triển bởi Antigravity</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

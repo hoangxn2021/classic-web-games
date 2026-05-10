@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.env
+
+# Logs
+logs/
+*.log
+
+# AI/Claude metadata (Tùy chọn, thường không nên ignore thư mục skills, nhưng tuỳ cấu hình)
+# .claude/
+
+# C# build outputs
+*.exe
+*.dll
+*.pdb
+obj/
+bin/
+.vs/
+
+# OS generated files
+.DS_Store
+Thumbs.db

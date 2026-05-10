@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario - Modern Classic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="hud glass">
+            <div class="hud-item">
+                <span class="label">ĐIỂM</span>
+                <span id="score" class="value">000000</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">VÀNG</span>
+                <span id="coins" class="value">x00</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">THẾ GIỚI</span>
+                <span class="value">1-1</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">THỜI GIAN</span>
+                <span id="time" class="value">400</span>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div id="overlay" class="overlay">
+                <div class="overlay-content">
+                    <h1 id="overlay-title">MARIO PHIÊU LƯU</h1>
+                    <p class="subtitle">PHIÊN BẢN HIỆN ĐẠI</p>
+                    <button id="start-btn" class="btn-primary">BẮT ĐẦU</button>
+                    <div class="controls-hint">
+                        <p>← → Di chuyển | Dấu cách Nhảy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-controls">
+            <div class="d-pad">
+                <button id="left" class="ctrl-btn">←</button>
+                <button id="right" class="ctrl-btn">→</button>
+            </div>
+            <div class="actions">
+                <button id="jump" class="ctrl-btn jump-btn">NHẢY</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
